@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tax Pack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Tax Pack <span>Australian tax return prep for sole traders</span></div>
+  <div class="controls">
+    <label for="fy">Income year <select id="fy"></select></label>
+    <div class="seg" role="group" aria-label="Lodging as">
+      <button type="button" data-household="single" aria-pressed="true">Single</button>
+      <button type="button" data-household="combined" aria-pressed="false">Combined</button>
+    </div>
+    <label for="scope">Showing <select id="scope"></select></label>
+  </div>
+</header>
+<div id="banner"></div>
+<div class="layout">
+  <nav id="nav" aria-label="Steps">
+    <ol>
+      <li><a href="#overview"><span class="n" aria-hidden="true">•</span><span class="label">Overview</span></a></li>
+      <li><a href="#setup"><span class="n" aria-hidden="true">1</span><span class="label">Set up</span></a></li>
+      <li><a href="#import"><span class="n" aria-hidden="true">2</span><span class="label">Statements</span></a></li>
+      <li><a href="#review"><span class="n" aria-hidden="true">3</span><span class="label">Review</span><span class="badge" hidden></span></a></li>
+      <li><a href="#invoices"><span class="n" aria-hidden="true">4</span><span class="label">Invoices</span><span class="badge" hidden></span></a></li>
+      <li><a href="#checklist"><span class="n" aria-hidden="true">5</span><span class="label">Checklist</span><span class="badge" hidden></span></a></li>
+      <li><a href="#summary"><span class="n" aria-hidden="true">6</span><span class="label">Summary</span></a></li>
+      <li><a href="#pack"><span class="n" aria-hidden="true">7</span><span class="label">Agent pack</span></a></li>
+    </ol>
+  </nav>
+  <main id="view" tabindex="-1"><p class="muted">Loading…</p></main>
+</div>
+<p class="foot">Tax Pack organises records for a registered tax agent. Its suggestions and estimates are general information, not tax advice.</p>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/taxdata.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/reconcile.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/actions.js"></script>
+<script src="js/export.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/views.js"></script>
+<script>TaxApp.ui.start();</script>
+</body>
+</html>
