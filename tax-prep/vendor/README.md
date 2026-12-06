@@ -1,4 +1,4 @@
-Third-party libraries, copied unmodified from npm so the app works offline.
+Third-party libraries from npm, bundled so the app works offline. The only change is the escaping described at the end.
 
 | File | Package | Version | Licence |
 |---|---|---|---|
