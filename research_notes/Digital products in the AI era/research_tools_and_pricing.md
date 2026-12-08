@@ -1,0 +1,50 @@
+# Research tools and pricing for validating a digital product niche (as at 8 December 2026)
+
+Status: IN PROGRESS — notes are being saved incrementally. Sections below are filled as evidence arrives.
+
+Evidence labels used throughout:
+- [PAGE] = fact read from a full page fetch in this session (8 Dec 2026).
+- [SNIPPET] = fact seen only in a search-result summary; wording of the underlying page not verified.
+- [DATED?] = price seen only in an undated or pre-2026 source; re-check before paying.
+
+## RAW LOG (batch 1–2, all SNIPPET-level; WebFetch blocked: erank.com and keywordseverywhere.com failed DNS under session network policy)
+- eRank: Free $0; Basic US$5.99/mo; Pro US$9.99/mo; Expert US$29.99/mo; free = 5 keyword lookups/day, 1 shop 50 listings, 5 listing audits/day (erank.com/plans snippet). Conflict: eRank help centre says Basic retired Aug 2025 vs plans page still showing Basic. https://erank.com/plans ; https://hc.erank.com/en/articles/12812968-tool-quotas-for-each-erank-plan
+- eRank gives shop-level stats + keyword data, not per-listing revenue (revenuegeeks compare). https://revenuegeeks.com/compare/erank-vs-everbee
+- EverBee: vendor claims ~80% accuracy, no outside audit (autokeyworder; revenuegeeks). Review cites "SellerAIReady" audit: EverBee undercounts; a seller's 40 sticker sales showed as zero (ecommerceparadise) — unverified. https://autokeyworder.com/blog/erank-vs-everbee ; https://ecommerceparadise.com/everbee-review-2026/
+- EverBee price conflict: Oct-2026 page: Growth US$39/mo or US$299/yr; Business US$828/yr (autokeyworder). Older mid-2026: Growth US$29.99/mo or 19.99 annual; Business US$99/69. Hobby free: no revenue data, 10 keyword results. https://autokeyworder.com/blog/everbee-pricing/ ; https://revenuegeeks.com/software/everbee/pricing
+- Alura: Free / Basic / Growth / Professional. Annual-equivalent US$7.99 / 14.99 / 29.99 per month; month-to-month US$11.99 / 29.99 / 69.99. Official page: Professional US$29.99/mo = US$359.88 billed yearly. Free plan limits disputed. https://alura.io/pricing ; https://www.alura.io/pricing.md
+- Etsy API terms (last dated version found: 16 June 2025): scraping/automated access barred without written authorisation; developer docs say screen-scraping not allowed. https://www.etsy.com/legal/api ; https://developer.etsy.com/documentation
+- Marketplace Insights: no source found on country availability; "Enhanced Marketplace Insights remains in beta" (undated). https://www.ecommercebytes.com/tag/etsy-marketplace-insights/
+- Keywords Everywhere: Bronze US$84/yr for 100,000 credits (1 seat); Silver US$168/yr 400,000 credits; credits expire after 12 months (official compare-plans snippet). https://keywordseverywhere.com/compare-plans.html
+- GummySearch: closed to new customers 30 Nov 2025 after failing to get Reddit commercial API licence; full shutdown / data deletion 1 Dec 2026. https://gummysearch.com/closing-time/ ; https://redship.io/blog/gummysearch-shut-down-alternatives
+
+## RAW LOG (batch 3–4, all SNIPPET-level)
+- Ahrefs: Lite US$129/mo, Standard US$249, Advanced US$449 (official pricing snippet). Starter US$29/mo, credit-based, 100 credits/mo, monthly renewal only (Ahrefs blog). Keywords Explorer NOT in free Ahrefs Webmaster Tools. https://ahrefs.com/pricing ; https://ahrefs.com/blog/starter-plan
+- DataForSEO: pay-as-you-go, US$50 minimum top-up, balance does not expire; 1,000 SERPs US$0.60; US$1 free trial credit. Remote MCP at mcp.dataforseo.com/v3/mcp + local npx/Docker. https://dataforseo.com/pricing ; https://dataforseo.com/help-center/minimum-payment ; https://dataforseo.com/seo-mcp-server
+- Firecrawl: Free 1,000 credits/mo (older sources: 500 one-time); Hobby US$19/mo or US$16 annual, 5,000 credits (older: 3,000); MCP included in all plans. https://www.firecrawl.dev/pricing
+- Apify: Free = US$5 platform usage/mo (one source says one-time); Starter US$29; Scale US$199. Etsy search actor from US$0.25/1,000; other Etsy actors ~US$0.90–6/1,000; Reddit search scraper from US$1/1,000 results. https://apify.com/pricing ; https://apify.com/litescrape/etsy-search ; https://apify.com/devcake/reddit-search-scraper/pricing
+- Reddit Data API: free tier 100 queries/min per OAuth client, non-commercial only; commercial use needs separate agreement, no rate card; US$0.24/1,000 calls is a 2023 quote. https://www.redditapis.com/blogs/reddit-api-commercial-use-licensing-explained-2026 ; https://data365.co/blog/reddit-api-limits
+- Mangools: entry ~US$29.90/mo billed yearly or US$49 monthly (conflicting; country-dependent); free 5 lookups/24h. https://www.capterra.com/p/168644/Mangools/pricing/ ; https://mangools.com/faq
+- AI visibility: Otterly Lite US$29/mo 15 prompts; Peec €89–199/mo; Profound Enterprise-only custom, self-serve retired Sep 2026 (as of 21 Nov 2026 per one source); Ahrefs Brand Radar add-on conflicting (US$398/mo vs US$50+129). https://detailed.com/ai-visibility-tools-pricing/ ; https://resources.rework.com/tools/aeo-ai-visibility/best-otterly-alternatives
+- SparkToro: entry paid US$50/mo; free tier 5/10/20 searches conflicting; TrustRadius tiers US$50/150/300. https://www.trustradius.com/products/sparktoro/pricing
+- Search APIs: Tavily 1,000 free credits/mo then US$8/1,000; Exa US$4–7/1,000; Perplexity Search API US$5/1,000 (no free); SerpApi US$25/mo for 1,000 searches (conflict: US$15 / 250 free); Brave US$5/1,000 with US$5 free monthly credit. https://dupple.com/learn/best-search-apis-for-ai-agents ; https://toolradar.com/guides/web-search-api-pricing-for-ai-agents
+- GKP: ranges for low/no-spend accounts; volumes are bucketed/rounded; Ahrefs 72k-keyword study GKP vs GSC diverge. https://support.google.com/google-ads/answer/3022575?hl=en-AU ; https://ahrefs.com/blog/gsc-gkp-search-volume-study/ ; https://www.sistrix.com/?p=96120
+- Marmalead US$19/mo or US$190/yr (12 Oct 2026 check), no free plan; Sale Samurai US$19.99/mo or US$199.90/yr, ~20 free searches/mo; EtsyHunt free + from ~US$3.99–7.99/mo; InsightFactory no reliable price. https://sellertoolshq.com/alternatives/marmalead-alternatives/ ; https://sellertoolshq.com/alternatives/sale-samurai-alternatives/
+- MCP: Ahrefs remote MCP (OAuth, paid plan; npm repo archived 24 Feb 2026); Semrush remote MCP metered in API units; DataForSEO remote+local. https://mcp.directory/blog/ahrefs-vs-semrush-vs-dataforseo-mcp-2026
+
+## RAW LOG (batch 5–6, all SNIPPET-level)
+- Marketplace Insights: 15 keyword searches/week free, each result viewable 7 days; Etsy Plus (US$10/mo, incl. 15 listing credits + US$5 ads credit) = unlimited; rollout "shop by shop"; nothing found on AU/UK. https://help.etsy.com/hc/en-us/articles/35122361353239 ; https://help.erank.com/blog/etsy-marketplace-insights-tool/
+- Alura help centre: estimates = Etsy API data + proprietary algorithm; margin of error "up to around 20%". https://alura.io/help-center/about-our-sales-and-revenue-estimates
+- eRank: keyword volumes from third-party analytics / opt-in panel "millions of panelists"; no data for low-volume long-tail. https://help.erank.com/features/keyword-tool/ ; no public Etsy keyword-volume API endpoint (competitor blog) https://www.listifyai.net/blog/are-etsy-keyword-tools-accurate
+- Reddit v. Perplexity/SerpApi: SDNY Judge Engelmayer 31 Jul 2026 largely denied motions to dismiss. https://www.mediapost.com/publications/article/416950/reddit-can-proceed-with-scraping-claims-against-perplexity.html ; https://www.law360.com/ip/articles/2508228
+- Semrush: free account 10 requests/day; paid from US$139.95/mo (Capterra). Similarweb: free version exists; paid from US$125/mo. https://www.capterra.com/p/148472/SimilarWeb-Pro/pricing/ ; https://capterra.com/p/151962/SEMrush/pricing
+- F5Bot free; Syften US$19.95–29.95/mo (conflict); Brand24 from US$199/mo. https://redship.io/best-brand24-alternatives ; https://www.capterra.com/p/149054/Brand24/pricing/
+- Carrd: Pro Lite US$9/yr, Pro Standard US$19/yr (custom domain + forms), Pro Plus US$49/yr. https://onepagelove.com/carrd-pricing
+- Framer Basic US$10/mo annual (US$15 monthly); Lovable Pro US$25/mo 100 credits; Gumroad 10% + US$0.50 direct, 30% Discover (Oct 2026). https://dupple.com/learn/framer-pricing ; https://docs.lovable.dev/introduction/subscription-plans ; https://checkoutpage.com/blog/gumroad-fees
+- !! Lemon Squeezy: sign-ups closed 16 Nov 2026; shuts down 31 Mar 2027 (checkoutpage.com banner; dodopayments review). https://checkoutpage.com/tools/lemon-squeezy-fee-calculator ; https://dodopayments.com/blogs/lemonsqueezy-review
+- Meta ads benchmarks (Feb 2026 report, 1,247 accounts): CPM US$16.80, CPC US$0.87, CVR 2.7%; traffic test US$10–50/day. https://contentstudio.io/blog/meta-ads-benchmarks ; https://bir.ch/blog/how-much-should-i-spend-on-facebook-ads
+- Bright Data MCP: free 5,000 requests/mo; then US$1.5/1,000. https://brightdata.com/pricing/mcp-server
+- Google Trends API: alpha since Jul 2025, application required, still limited 2026. https://developers.google.com/search/apis/trends
+- AlsoAsked Basic US$15/mo (US$12 annual) 100 searches; AnswerThePublic US$99/mo (US$79 annual) per Capterra; Ubersuggest US$12–29/mo, lifetime US$120–290; Keysearch US$17–24/mo. https://ecommerceparadise.com/alsoasked-pricing/ ; https://www.g2.com/products/answerthepublic-com/pricing ; https://searchatlas.com/blog/ubersuggest-vs-answerthepublic/
+- ATO Taxation Statistics 2023–24 released 17 Jun 2026; Table 26 rental schedule items by state and net rent position 2012–13 to 2023–24; Table 25 selected items by postcode; housingdata.gov.au postcode rent dashboard. https://www.ato.gov.au/about-ato/research-and-statistics/in-detail/taxation-statistics/taxation-statistics-2023-24 ; https://www.housingdata.gov.au/visualisation/housing-market/ownership-of-rental-properties
+- Ad libraries free: Meta Ad Library; Google Ads Transparency Center (last 30 days); TikTok ad library. https://transparency.meta.com/researchtools/ad-library-tools ; https://creatify.ai/id/blog/meta-google-tiktok-ad-libraries-explained-how-to-search-every-platform-s-ad-database-in-2026
